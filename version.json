@@ -1,6 +1,6 @@
 {
-  "versionCode": 133,
+  "versionCode": 134,
   "versionName": "0.9.0",
-  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v133/workoutlog-133.apk",
-  "notes": "운동팁에 벤치프레스 가이드 추가, 수영 버튼 이동 및 심박 연동 테스트 메뉴 삭제"
+  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v134/workoutlog-134.apk",
+  "notes": "운동팁을 첫 탭으로 배치하고 웨이트에서 시작하도록 가로 스와이프 감도 조정"
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 136,
-  "versionName": "0.9.2",
-  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v136/workoutlog-136.apk",
-  "notes": "0.9.2 배포: 운동팁에 77종 운동 가이드 반영"
+  "versionCode": 137,
+  "versionName": "0.9.3",
+  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v137/workoutlog-137.apk",
+  "notes": "0.9.3 운동팁 검색과 즐겨찾기, 운동 카드에서 종목별 가이드 열기"
 }

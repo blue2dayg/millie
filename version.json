@@ -1,6 +1,6 @@
 {
-  "versionCode": 145,
-  "versionName": "5.47.1.2",
-  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v145/workoutlog-145.apk",
-  "notes": "[테스트] 시간 입력 검증 결과가 도착한 뒤 운동 테스트 종료"
+  "versionCode": 146,
+  "versionName": "5.47.1.3",
+  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v146/workoutlog-146.apk",
+  "notes": "[개선] 5.47.1.3 네 탭의 상단 여백을 줄이고 설정 버튼을 첫 줄에 통합"
 }

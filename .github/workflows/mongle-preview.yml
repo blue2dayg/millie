@@ -1,0 +1,26 @@
+name: Attach Mongle preview 0.3.0-preview.1
+on:
+  push:
+    branches: ['mongle-preview-0.3.0-1']
+permissions:
+  contents: write
+jobs:
+  attach:
+    if: github.repository == 'blue2dayg/millie'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the fixed preview and upload to the draft
+        working-directory: mongle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          file=mongle-0.3.0-preview.1.apk
+          tag=mongle-v0.3.0-preview.1
+          echo "9bbe51f2224bdd42860305311c4f188e21497318180776c643a87d8c73709b96  $file" | cmp - "$file.sha256"
+          sha256sum -c "$file.sha256"
+          gh api repos/blue2dayg/millie/releases/482920347 --jq '[.draft,.prerelease,.tag_name]|@tsv' | grep -Fx $'true\ttrue\tmongle-v0.3.0-preview.1'
+          gh release upload "$tag" "$file" "$file.sha256" --repo blue2dayg/millie

@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.6",
-  "apkUrl": "https://raw.githubusercontent.com/blue2dayg/millie/main/plantcare/plantcare-10.apk",
-  "notes": "물주기를 내일 또는 3일 뒤로 미루고, 가족과 사진 일기를 공유하세요. 영양제·분갈이 반복 알림과 홈 화면 위젯도 추가했습니다."
+  "versionCode": 11,
+  "versionName": "2.7",
+  "apkUrl": "https://raw.githubusercontent.com/blue2dayg/millie/main/plantcare/plantcare-11.apk",
+  "notes": "홈에서 가족 활동과 월별 통계를 확인하세요. 화분별로 물주기와 성장 일기를 모아 보고 영양제·분갈이 완료 기록도 함께 볼 수 있어요."
 }

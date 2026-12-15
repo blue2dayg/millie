@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.5",
-  "apkUrl": "https://raw.githubusercontent.com/blue2dayg/millie/main/plantcare/plantcare-9.apk",
-  "notes": "홈과 화분 갤러리, 이름 검색, 월별 물주기 달력, 앱 업데이트 확인을 추가했습니다."
+  "versionCode": 10,
+  "versionName": "2.6",
+  "apkUrl": "https://raw.githubusercontent.com/blue2dayg/millie/main/plantcare/plantcare-10.apk",
+  "notes": "물주기를 내일 또는 3일 뒤로 미루고, 가족과 사진 일기를 공유하세요. 영양제·분갈이 반복 알림과 홈 화면 위젯도 추가했습니다."
 }

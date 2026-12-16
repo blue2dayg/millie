@@ -1,6 +1,6 @@
 {
-  "versionCode": 148,
+  "versionCode": 149,
   "versionName": "5.47.1.5",
-  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v148/workoutlog-148.apk",
-  "notes": "[개선] 5.47.1.5 서재 페이지 넘김·다크 배경·책 이름 변경 및 딥스·풀업·친업 체중 반영"
+  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v149/workoutlog-149.apk",
+  "notes": "[개선] 5.47.1.5 웨이트 운동 중 체중 변화량 입력 및 운동별 기록"
 }

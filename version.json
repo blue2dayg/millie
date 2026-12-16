@@ -1,6 +1,6 @@
 {
-  "versionCode": 149,
-  "versionName": "5.47.1.5",
-  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v149/workoutlog-149.apk",
-  "notes": "[개선] 5.47.1.5 웨이트 운동 중 체중 변화량 입력 및 운동별 기록"
+  "versionCode": 150,
+  "versionName": "5.47.1.6",
+  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v150/workoutlog-150.apk",
+  "notes": "[개선] 5.47.1.6 서재와 운동 모드 분리 및 운동 이어하기 개선"
 }

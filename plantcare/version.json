@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.7",
-  "apkUrl": "https://raw.githubusercontent.com/blue2dayg/millie/main/plantcare/plantcare-11.apk",
-  "notes": "홈에서 가족 활동과 월별 통계를 확인하세요. 화분별로 물주기와 성장 일기를 모아 보고 영양제·분갈이 완료 기록도 함께 볼 수 있어요."
+  "versionCode": 12,
+  "versionName": "2.8",
+  "apkUrl": "https://raw.githubusercontent.com/blue2dayg/millie/main/plantcare/plantcare-12.apk",
+  "notes": "화분 상세에서 물주기 미루기를 누르면 1일, 3일, 5일, 7일, 10일, 14일 중 선택할 수 있어요. 각 버튼에서 다음 확인 날짜와 요일도 확인하세요."
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 146,
-  "versionName": "5.47.1.3",
-  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v146/workoutlog-146.apk",
-  "notes": "[개선] 5.47.1.3 네 탭의 상단 여백을 줄이고 설정 버튼을 첫 줄에 통합"
+  "versionCode": 147,
+  "versionName": "5.47.1.4",
+  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v147/workoutlog-147.apk",
+  "notes": "[추가] 5.47.1.4 서재 탭에 오프라인 TXT 전자책 뷰어와 이어읽기, 검색, 북마크 추가"
 }

@@ -1,6 +1,6 @@
 {
-  "versionCode": 147,
-  "versionName": "5.47.1.4",
-  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v147/workoutlog-147.apk",
-  "notes": "[추가] 5.47.1.4 서재 탭에 오프라인 TXT 전자책 뷰어와 이어읽기, 검색, 북마크 추가"
+  "versionCode": 148,
+  "versionName": "5.47.1.5",
+  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v148/workoutlog-148.apk",
+  "notes": "[개선] 5.47.1.5 서재 페이지 넘김·다크 배경·책 이름 변경 및 딥스·풀업·친업 체중 반영"
 }

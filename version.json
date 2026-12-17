@@ -1,6 +1,6 @@
 {
-  "versionCode": 152,
-  "versionName": "5.47.1.7",
-  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v152/workoutlog-152.apk",
-  "notes": "[개선] 5.47.1.7 전자책 좌우 탭으로 페이지 이동 및 안드로이드 내비게이션 바 유지"
+  "versionCode": 155,
+  "versionName": "5.47.1.8",
+  "apkUrl": "https://github.com/blue2dayg/millie/releases/download/v155/workoutlog-155.apk",
+  "notes": "[수정] 5.47.1.8 서명 변경 · 설치 전 운동 기록과 서재의 TXT 원본을 따로 보관하세요."
 }

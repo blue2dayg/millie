@@ -1,0 +1,26 @@
+name: Attach Starlight 0.6.0 preview
+on:
+  push:
+    branches: ['mongle-star-0.6.0-1']
+permissions:
+  contents: write
+jobs:
+  attach:
+    if: github.repository == 'blue2dayg/millie' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify signed APK digest and attach to the matching draft only
+        working-directory: mongle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          file=mongle-star-0.6.0-preview.1.apk
+          tag=mongle-star-v0.6.0-preview.1
+          echo "9dfe69e1a54ff14e813de943bf83fa75b41c803c5db967156d08d3648e3b3dc5  $file" | cmp - "$file.sha256"
+          sha256sum -c "$file.sha256"
+          gh api repos/blue2dayg/millie/releases/497206296 --jq 'select(.draft == true and .prerelease == true) | .tag_name' | grep -Fx "$tag"
+          gh release upload "$tag" "$file" "$file.sha256" --repo blue2dayg/millie

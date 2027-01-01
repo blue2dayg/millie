@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "keyId": "ktx-1",
+  "channel": "stable",
+  "revision": 1,
+  "issuedAt": 1798817768,
+  "expiresAt": 1830353768,
+  "packageName": "kr.blue2dayg.ktx",
+  "kind": "config",
+  "minCode": 1,
+  "maxCode": 1,
+  "tago": true,
+  "useHome": false,
+  "notice": "",
+  "signature": "Wsw1NPCnTMsHlXJiGs4Q4J0/8zvjZLFPVyWRzdyCUQs5ckbZyckCPWH+MoKIfu8Q/jgm9ri7tdBRQ+GjermAshYxOysYtIaSIo4dnZ0K7ZgipHyRId2U9pUD7z4U+1WIbDS7OxG6qc4fbe8f73X/qAbaO5nxfGU+gjMqWTVD4vC6KVYgjfFYQiI5aq47xZArRIRvRZshdQ0rMIl1vlJB/2uIm0ZaUbAiN7adiSuuIWnLNuFcBBBv6hOPybOoQlyX5zrOL28F4bLnFaSDm6I8ed8zYn0o6/o+MmL99E5cea71i8zbA+dqWEiqwBSQPErhlxCrIvKsZIn/KU5Yf9tKBOMi0i+rQJKNFr5o1d4/7zn1Xhr5flO2wMjxZjQ+j2S9EASTmd/vkWc2hIolYopH8OlkprDgpjZGggL9jtbDDM9ALPFyyHnU8ipQVL3+L4tCC9yWMOIJhYJwIVWOZMStIhm0vKsid/4kARQBFNXxz8VQWKXNuMftZ/E5uQ+0auor"
+}

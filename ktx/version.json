@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "keyId": "ktx-1",
+  "channel": "stable",
+  "revision": 1,
+  "issuedAt": 1798817768,
+  "expiresAt": 1830353768,
+  "packageName": "kr.blue2dayg.ktx",
+  "kind": "version",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "size": 54194,
+  "sha256": "e77f014071febaf5ded4fdbf16b4efaa7591052a544d2754c4ba1864709b2c60",
+  "apk": "KTX-1.apk",
+  "minSdk": 28,
+  "notes": "첫 출시 · KTX 여정 저장, TAGO 시간표, 코레일 공식 예매 연결, 결제 기한 알림 및 앱 내 업데이트",
+  "signature": "tX1P5q6X2Z0vz0Sn0J1ZomcemS4lUNmdnE/p3MEYG+sAiZhJEjHmUEIyZUCILu4V2fhPztKzGFNCgiyjGpWy1zpQHyWQZZXJtG+v2xPilfx7ZCQyAYUYOcfoi1ExQ2mct3A1mj0Uygku3LxTKRmE6ODGngQN9OpadHfrKfDZEwwQb4IrP6JgyPXGP6Nv0nL7SDkxUCqdNX8O63dbGzsTQJ3bYGfxy+Ut/pI1JK/qW7c6FP04yrfu1rP6uq1bxL/baXimU5Y3qosMa/qUPMGIgwufGVXVj7fw5ywepq0EdHRmnDQBHglETGKuk/HMxhG7d7NZ5mPrjYxcaDKEIb4QpOOg7hExJkOacA7xr/fU/swiF3DFD7cfj17eTggSddBL1Stu/jSK14IT+H2lPHMQ7eSzXoqyz73fcNjSMCIRQyzfEEHljXqh7g/zdXNntjXC/pdlmM3wdjxuKpDr6Jt8tG3F4/szQ8F/NmaM4PmnQrCjTNECufwIRRbEQF2Xohq0"
+}

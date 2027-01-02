@@ -2,15 +2,15 @@
   "schema": 1,
   "keyId": "ktx-1",
   "channel": "stable",
-  "revision": 11,
-  "issuedAt": 1798860491,
-  "expiresAt": 1830396491,
+  "revision": 12,
+  "issuedAt": 1798863685,
+  "expiresAt": 1830399685,
   "packageName": "kr.blue2dayg.ktx",
   "kind": "config",
   "minCode": 1,
-  "maxCode": 11,
+  "maxCode": 12,
   "tago": true,
   "useHome": false,
   "notice": "",
-  "signature": "VMYYJOll9tPfWjSbO7xbJ7C74Mp2lvPXODOK+YX8IIIh/YArJ1kJvHKi7ArdGVWgAsdb19c5pUp+cnrGLXfDxtM5V9isgzjaYZKsfRFMNfFCmjhhh0dKe3WAcjxehw2KaBDnaOIpSuhU7u5ksxMXH4Ba5MWbZauuRD49upJLmB8YZD5tWK2qeuCeLJjFvFfkkv+/hdzWwTi+i9Rzvz5cP8s67IIOB/KcwE5oca+wjgOyUm04MsDuoIuG60XkqoujPlne2WYkiv2Oz/tSATj3ue65mbiM/HzKFl3F3zHkiYkiDkrpCvVgkAhVxViyGtcGZUTe1YlAjnRXHnVTBrT1X9b4YzHA4j1DbdATzZOYYTPRlJNzgWQfUdeIKcCqWQzjyn3C724Ll/HUw+1XCplPaUmv6ZEuyqNxWiUGi+mFDymdQF331EiHlp9ZVlBXPmK6r8aMOHAP3gkYF3S1nalkdMt3DmBRH+iYVa3i1r8ViDfhyHJ0ZF6kOIRGjRVyzD7R"
+  "signature": "U0XxVx3wAkbYgSjVcWvFivOTbpJuMtxu5sSTP6TPMh2+Yf7LyRicWKXAzFwtL9NUWoKOr82IM3pVOtlC8BFfitZtd3ElnqgHku2GfW+2rxTNZGu+mLhC/YMDgEp9XE0Ax5O5uOMe+xczzPNMOE4jJdWu04P+iEENkD5IECI3WlrCwy/fh7lljFDzjeASg80dBueemjccymq5wzJgjwad5vt0rxD+tdjpt3ZqkptpUUjLixQswM/pX2y3Wle41ycQvbrmdbDVHlLcBj6btb7n30ILVRiZq5wqCCKY4wBOg+y7Ua7IvW5tY+L0DL5FVZjLXLMP58JLfdqunJSJbqCDgBLjtsw3lqTqacD74BD63wGvQwaVThNYeSOYJeKDH9b6GbffrEAIJASGH/67RU+Lm26BS3FDaYKGk4LojIUefFK2p+AYK+UxWVb0p5YAnRnvlUOiRV9k5MnuEef7F98UCV3Q/z5j5dcvub+ZE9j6RaA/3aRRID1nuyC2kd+uopeG"
 }

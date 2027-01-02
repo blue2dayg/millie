@@ -1,8 +1,8 @@
 {
   "packageName": "kr.swimon.app.stable",
-  "versionName": "1.0.26",
-  "versionCode": 27,
-  "apk": "SwimOn-1.0.26.apk",
-  "size": 95254,
-  "sha256": "9d23255a0aa87c78a7001333c537988cbd02c94e181b7fd91237494bae3860ee"
+  "versionName": "1.0.27",
+  "versionCode": 28,
+  "apk": "SwimOn-1.0.27.apk",
+  "size": 99350,
+  "sha256": "5d06cec583d54900dfffb3fcb544af83e62bcfc1bc0bd8ecff172f31f1973de0"
 }
